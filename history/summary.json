@@ -10,14 +10,12 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1367,
-    "timeDay": 1624,
-    "timeWeek": 1579,
+    "time": 1368,
+    "timeDay": 1648,
+    "timeWeek": 1582,
     "timeMonth": 1627,
     "timeYear": 1517,
-    "dailyMinutesDown": {
-      "2025-12-07": 21
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Docs",
@@ -31,9 +29,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 216,
-    "timeDay": 242,
-    "timeWeek": 237,
-    "timeMonth": 198,
+    "timeDay": 205,
+    "timeWeek": 238,
+    "timeMonth": 199,
     "timeYear": 208,
     "dailyMinutesDown": {}
   }
